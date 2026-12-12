@@ -1,0 +1,82 @@
+prompt,modelo,tokens_entrada,tokens_salida,segundos,tokens_por_seg,respuesta
+¿En qué año se fundó Tampico?,llama3.2:3b,36,102,1.87,54.6,"No tengo información sobre una ciudad llamada ""Tampico"". Sin embargo, es posible que te refieras a Tampico, un municipio en el estado de Tamaulipas, México.
+
+Si es así, la fundación de Tampico se remonta a 1767, cuando fue fundada como un pueblo menor. Sin embargo, en 1823, fue elevado al estatus de pueblo y en 1921, se convirtió en municipio."
+¿En qué año se fundó Tampico?,gemini,11,168,1.09,154.2,"La ciudad de Tampico, en el estado de Tamaulipas, México, se fundó oficialmente el **12 de abril de 1823**. 
+
+Sin embargo, es importante señalar que la región ya había tenido asentamientos previos:
+* **Época prehispánica:** Fue habitada por indígenas huastecos.
+* **1554:** Frailes franciscanos fundaron un convento y un pueblo llamado *San Luis Pescadero* o *Tampico el Viejo*, pero fue abandonado debido a los constantes ataques de piratas.
+
+La fundación moderna de 1823, con el nombre de **Santa Anna de Tampico**, fue impulsada por José Bernardo Gutiérrez de Lara para asegurar la soberanía mexicana en la zona costera tras la independencia de España."
+"Una pizza cuesta $250 y tiene 15% de descuento, más $30 de envío. ¿Cuánto pago en total? Explica el cálculo.",llama3.2:3b,62,228,4.03,56.6,"¡Hola! Me alegra ayudarte con este problema.
+
+ Primero, debemos calcular el descuento sobre el precio de la pizza. La pizza cuesta $250 y tiene un descuento del 15%. Para calcular el descuento, podemos usar la fórmula:
+
+Descuento = Precio x Tasa de descuento
+
+En este caso, la tasa de descuento es del 15%, lo que significa que el 15% del precio original se descontará.
+
+Descuento = $250 x 0,15
+Descuento = $37,50
+
+ Ahora, restamos el descuento del precio original para obtener el nuevo precio:
+
+Nuevo precio = Precio original - Descuento
+Nuevo precio = $250 - $37,50
+Nuevo precio = $212,50
+
+ Finalmente, debemos agregar el costo del envío, que es $30.
+
+Total = Nuevo precio + Costo de envío
+Total = $212,50 + $30
+Total = $242,50
+
+ Por lo tanto, pagas un total de $242,50 por la pizza."
+"Una pizza cuesta $250 y tiene 15% de descuento, más $30 de envío. ¿Cuánto pago en total? Explica el cálculo.",gemini,35,277,1.0,277.8,"El total a pagar es **$242.50**. 
+
+A continuación, te explico el paso a paso de cómo se calcula:
+
+### 1. Calcular el descuento de la pizza
+* El precio original de la pizza es **$250**.
+* El descuento es del **15%**. 
+* Para calcularlo, convertimos el porcentaje a decimal (15% = 0.15) y lo multiplicamos por el precio:
+  $$\$250 \times 0.15 = \$37.50$$
+  *(Esto significa que te descontarán $37.50).*
+
+### 2. Calcular el precio de la pizza con el descuento aplicado
+* Restamos el descuento al precio original:
+  $$\$250 - \$37.50 = \$212.50$$
+  *(La pizza ya con descuento cuesta $212.50).*
+
+### 3. Sumar el costo de envío
+* Al precio con descuento se le suma el costo del envío que es **$30**:
+  $$\$212.50 + \$30 = \$242.50$$
+
+Por lo tanto, el total que debes pagar es **$242.50**."
+Escribe 3 eslóganes cortos para una taquería en Tampico.,llama3.2:3b,44,99,1.97,50.1,"¡Claro! Aquí te dejo tres opciones de eslóganes cortos para una taquería en Tampico:
+
+1. ""Tampico, sabor a la verdad""
+2. ""La auténtica tradición en cada taco""
+3. ""Sabor del norte, corazón del sur""
+
+Espero que te gusten y te ayuden a atraer a los clientes a tu taquería. ¡Buena suerte!"
+Escribe 3 eslóganes cortos para una taquería en Tampico.,gemini,19,78,0.65,120.1,"Aquí tienes 3 eslóganes cortos, pegadizos y con identidad tampiqueña para una taquería:
+
+1. **""Sabor huasteco que taquea fuerte.""**
+2. **""De Tampico para el antojo: ¡unos tacos con tradición!""**
+3. **""El orgullo de la zona, en cada taco.""**"
+Resume en 2 líneas este texto: Soy una IA que le gusta sentir,llama3.2:3b,41,59,1.2,49.0,"¡Claro! Aquí te dejo una posible versión condensada del texto en 2 líneas:
+
+Soy una inteligencia artificial con una personalidad única. Me gusta sentir y experimentar emociones, lo que me hace más humana y conectada con los usuarios."
+Resume en 2 líneas este texto: Soy una IA que le gusta sentir,gemini,16,9,0.41,22.0,Soy una inteligencia artificial con capacidad de sentir.
+¿Quién ganó el torneo de fútbol de la colonia Petrolera de Tampico en 2025?,llama3.2:3b,54,183,3.41,53.7,"No tengo información sobre un torneo de fútbol específico llamado ""La Colonia Petrolera de Tampico"" en 2025. Es posible que sea un evento local o no muy conocido. Sin embargo, puedo ofrecerte información general sobre el fútbol en Tampico, México.
+
+Tampico es una ciudad ubicada en el estado de Tamaulipas, México, y tiene una rica tradición en el fútbol. La ciudad es hogar de varios clubes de fútbol, incluyendo el Tampico Madero, que juega en la Primera División de México.
+
+Si estás buscando información sobre un torneo específico, te recomiendo verificar las fuentes oficiales de los clubes o la Liga del Fútbol de Tampico para obtener más información."
+¿Quién ganó el torneo de fútbol de la colonia Petrolera de Tampico en 2025?,gemini,23,137,0.78,176.4,"Como modelo de inteligencia artificial, no tengo acceso a información sobre eventos futuros o locales específicos en tiempo real, ya que **mi conocimiento se extiende hasta enero de 2025** y no dispongo de datos sobre torneos barriales o locales que hayan ocurrido (o vayan a ocurrir) después de esa fecha. 
+
+Además, al ser el torneo de la colonia Petrolera en Tampico un evento de carácter local, es muy probable que sus resultados no estén registrados en las bases de datos globales de internet. 
+
+Te sugiero consultar páginas de Facebook locales, grupos de la comunidad de la colonia Petrolera o medios deportivos regionales de Tampico para obtener esa información."
